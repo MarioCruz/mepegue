@@ -87,3 +87,7 @@ footer.site p{color:var(--dim);margin:6px 0}
   header.site nav{gap:14px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.demo{margin:0;text-align:center}
+.demo video{width:min(300px,80vw);height:auto;display:block;margin:0 auto;border-radius:26px;border:1px solid var(--line);box-shadow:0 16px 40px rgba(0,0,0,.4);background:#000}
+.demo figcaption{margin-top:14px;opacity:.8}

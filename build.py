@@ -25,6 +25,9 @@ T = {
   steps=[("Photograph the losing hand", "Lay the leftover tiles face up and take a photo from straight above."),
          ("Check the count", "Every dot the app counted is circled on the photo, so a miss is obvious. Fix the number in a tap if it needs it."),
          ("Give the points", "Pick who was holding the tiles and the points go to the other team.")],
+  video_h="See it in action",
+  video_cap="A full game on a real iPhone: photograph the hand, check the circled dots, give the points.",
+  video_alt="Screen recording of Me Pegué on an iPhone: counting a hand from a photo, fixing the count, and winning a game",
   shots_h="A look at the app",
   shots=[("01_review", "A photo of dominoes with every counted dot circled, and the hand shown tile by tile"),
          ("02_board", "The scoreboard: Nosotros 67, Ellos 23, with the list of rounds"),
@@ -89,6 +92,9 @@ T = {
   steps=[("Tómale foto a las fichas", "Pon las fichas que quedaron boca arriba y tómales una foto desde arriba."),
          ("Revisa la cuenta", "Cada punto que la app contó queda marcado con un círculo en la foto, así un error se ve enseguida. Corrige el número con un toque si hace falta."),
          ("Da los puntos", "Elige quién se quedó con las fichas y los puntos van para el otro equipo.")],
+  video_h="Míralo en acción",
+  video_cap="Una partida completa en un iPhone de verdad: fotografía la mano, revisa los puntos marcados y da los puntos.",
+  video_alt="Grabación de pantalla de Me Pegué en un iPhone: contar una mano con una foto, corregir la cuenta y ganar una partida",
   shots_h="Un vistazo a la app",
   shots=[("01_review", "Una foto de fichas con cada punto marcado y la mano mostrada ficha por ficha"),
          ("02_board", "El marcador: Nosotros 67, Ellos 23, con la lista de datas"),
@@ -227,6 +233,16 @@ def home(t):
 <section id="how"><div class="wrap">
   <h2>{t['how_h']}</h2>
   <ol class="steps">{steps}</ol>
+</div></section>
+
+<section id="video"><div class="wrap">
+  <h2>{t['video_h']}</h2>
+  <figure class="demo">
+    <video controls playsinline preload="none" poster="{a}demo-poster.jpg" width="540" height="1174" aria-label="{t['video_alt']}">
+      <source src="{a}demo.mp4" type="video/mp4">
+    </video>
+    <figcaption>{t['video_cap']}</figcaption>
+  </figure>
 </div></section>
 
 <section><div class="wrap">
