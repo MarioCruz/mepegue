@@ -8,7 +8,7 @@ domain; all links between pages are relative and keep working either way.
 import os
 
 BASE = "https://mepegueapp.com/"
-EFFECTIVE = {"en": "15 November 2026", "es": "15 de noviembre de 2026"}
+EFFECTIVE = {"en": "26 November 2026", "es": "26 de noviembre de 2026"}
 MAIL = '<a class="em" href="#" data-u="mario" data-d="mariothemaker.com">mario [at] mariothemaker [dot] com</a>'
 
 T = {
@@ -56,15 +56,15 @@ T = {
   p_title="Me Pegué — Privacy Policy",
   p_desc="Me Pegué privacy policy: no data collected, no accounts, no tracking, no servers. Photos are counted on your phone and never uploaded.",
   p_h1="Privacy Policy",
-  p_meta="Effective {date} · Applies to the Me Pegué app for iPhone.",
+  p_meta="Effective {date} · Applies to the Me Pegué app for iPhone, iPad and Android.",
   p_short="<b>Short version:</b> Me Pegué does not collect your data. There are no accounts, no servers, no analytics and no tracking. The app never connects to the internet.",
   p_sections=[
    ("What Me Pegué accesses, and why",
-    "<p>Me Pegué asks for one permission, and only when you use it:</p><ul><li><b>Camera.</b> If you tap Take a photo, the app uses the camera so you can photograph the dominoes. You can decline, or turn it off later in Settings, and still use the app by choosing a photo or typing the count.</li></ul><p>If you tap Choose a photo, you pick one picture through Apple's photo picker. The app receives only that picture and has no access to the rest of your library.</p>"),
+    "<p>Me Pegué touches the camera and your photos only when you ask it to:</p><ul><li><b>Camera on iPhone and iPad.</b> If you tap Take a photo, the app asks for the Camera permission so you can photograph the dominoes. It is the only permission the app asks for. You can decline, or turn it off later in Settings, and still use the app by choosing a photo or typing the count.</li><li><b>Camera on Android.</b> The app asks for no permissions at all. If you tap Take a photo, your phone's own camera app opens, takes the picture, and hands that one picture back to Me Pegué.</li></ul><p>If you tap Choose a photo, you pick one picture through the photo picker built into your phone (Apple's on iPhone and iPad, Android's on Android). The app receives only that picture and has no access to the rest of your library.</p>"),
    ("What happens to your photos",
-    "<p>A photo is used for one thing: counting the dots. The counting runs on your phone. The photo is not uploaded, not shared, and not saved by the app; it is discarded when you finish or close the round.</p>"),
+    "<p>A photo is used for one thing: counting the dots. The counting runs on your phone. The photo is not uploaded, not shared, and not saved by the app; it is discarded when you finish or close the round. On Android, a picture from the camera sits in the app's temporary storage only long enough to be counted, and is then deleted.</p>"),
    ("What is stored",
-    "<p>The app stores your games on your phone: team names, the points of each round, the target score, and your language choice. This stays on your device and is not sent anywhere.</p>"),
+    "<p>The app stores your games on your phone: team names, the points of each round, the target score, and your language choice. The app itself never sends this anywhere.</p><p>If you have turned on your phone's own backup (iCloud on iPhone and iPad, Google backup on Android), that backup may include this saved game data, as it does for most apps. Backups are run by Apple or Google under your own account; the developer has no access to them.</p>"),
    ("What Me Pegué does not do",
     "<ul><li>It does <b>not</b> collect, sell or share personal data.</li><li>It does <b>not</b> use analytics, advertising or tracking tools.</li><li>It does <b>not</b> track you across apps or websites.</li><li>It has <b>no</b> accounts and needs no sign-in.</li><li>It makes <b>no</b> network connections.</li></ul>"),
    ("Third parties",
@@ -74,7 +74,7 @@ T = {
    ("Children",
     "<p>Me Pegué is not directed at children and collects no personal information from anyone, of any age.</p>"),
    ("Your control and deleting data",
-    "<p>You can turn off camera access in Settings at any time, undo rounds or start a new game inside the app, and remove everything by deleting the app. Because nothing is stored off your phone, deleting the app removes its data.</p>"),
+    "<p>On iPhone and iPad you can turn off camera access in Settings at any time; on Android there is no permission to turn off. You can undo rounds or start a new game inside the app, and remove everything by deleting the app. The app keeps its data only on your phone, so deleting the app removes it. A copy in your own iCloud or Google backup, if you use one, is managed in your Apple or Google account.</p>"),
    ("Changes to this policy",
     "<p>If this policy changes, the new version will be posted on this page with a new effective date.</p>"),
    ("Contact", "<p>Questions about privacy in Me Pegué? Email " + MAIL + ".</p>"),
@@ -123,15 +123,15 @@ T = {
   p_title="Me Pegué — Política de privacidad",
   p_desc="Política de privacidad de Me Pegué: no se recopilan datos, sin cuentas, sin rastreo, sin servidores. Las fotos se cuentan en tu teléfono y nunca se suben.",
   p_h1="Política de privacidad",
-  p_meta="Vigente desde el {date} · Aplica a la app Me Pegué para iPhone.",
+  p_meta="Vigente desde el {date} · Aplica a la app Me Pegué para iPhone, iPad y Android.",
   p_short="<b>En corto:</b> Me Pegué no recopila tus datos. No hay cuentas, ni servidores, ni analíticas, ni rastreo. La app nunca se conecta a internet.",
   p_sections=[
    ("A qué accede Me Pegué y por qué",
-    "<p>Me Pegué pide un solo permiso, y solo cuando lo usas:</p><ul><li><b>Cámara.</b> Si tocas Tomar foto, la app usa la cámara para que fotografíes las fichas. Puedes decir que no, o quitarlo después en Ajustes, y seguir usando la app eligiendo una foto o escribiendo la cuenta.</li></ul><p>Si tocas Elegir una foto, escoges una imagen con el selector de fotos de Apple. La app recibe solo esa imagen y no tiene acceso al resto de tu fototeca.</p>"),
+    "<p>Me Pegué toca la cámara y tus fotos solo cuando tú se lo pides:</p><ul><li><b>Cámara en iPhone y iPad.</b> Si tocas Tomar foto, la app pide el permiso de Cámara para que fotografíes las fichas. Es el único permiso que pide. Puedes decir que no, o quitarlo después en Ajustes, y seguir usando la app eligiendo una foto o escribiendo la cuenta.</li><li><b>Cámara en Android.</b> La app no pide ningún permiso. Si tocas Tomar foto, se abre la app de cámara de tu teléfono, toma la foto y le entrega esa sola foto a Me Pegué.</li></ul><p>Si tocas Elegir una foto, escoges una imagen con el selector de fotos de tu teléfono (el de Apple en iPhone y iPad, el de Android en Android). La app recibe solo esa imagen y no tiene acceso al resto de tu fototeca.</p>"),
    ("Qué pasa con tus fotos",
-    "<p>Una foto se usa para una sola cosa: contar los puntos. La cuenta se hace en tu teléfono. La foto no se sube, no se comparte y la app no la guarda; se descarta cuando terminas o cierras la data.</p>"),
+    "<p>Una foto se usa para una sola cosa: contar los puntos. La cuenta se hace en tu teléfono. La foto no se sube, no se comparte y la app no la guarda; se descarta cuando terminas o cierras la data. En Android, la foto de la cámara queda en el almacenamiento temporal de la app solo el tiempo necesario para contarla, y después se borra.</p>"),
    ("Qué se guarda",
-    "<p>La app guarda tus partidas en tu teléfono: los nombres de los equipos, los puntos de cada data, la meta de puntos y el idioma que elegiste. Eso se queda en tu dispositivo y no se envía a ningún lado.</p>"),
+    "<p>La app guarda tus partidas en tu teléfono: los nombres de los equipos, los puntos de cada data, la meta de puntos y el idioma que elegiste. La app nunca envía eso a ningún lado.</p><p>Si tienes activada la copia de seguridad de tu teléfono (iCloud en iPhone y iPad, la copia de Google en Android), esa copia puede incluir estos datos de tus partidas, como pasa con casi todas las apps. Las copias las manejan Apple o Google en tu propia cuenta; el desarrollador no tiene acceso a ellas.</p>"),
    ("Lo que Me Pegué no hace",
     "<ul><li><b>No</b> recopila, vende ni comparte datos personales.</li><li><b>No</b> usa herramientas de analíticas, publicidad ni rastreo.</li><li><b>No</b> te rastrea en otras apps ni en sitios web.</li><li><b>No</b> tiene cuentas ni pide iniciar sesión.</li><li><b>No</b> hace conexiones de red.</li></ul>"),
    ("Terceros",
@@ -141,7 +141,7 @@ T = {
    ("Menores",
     "<p>Me Pegué no está dirigida a menores y no recopila información personal de nadie, de ninguna edad.</p>"),
    ("Tu control y cómo borrar los datos",
-    "<p>Puedes quitar el acceso a la cámara en Ajustes cuando quieras, deshacer datas o empezar otra partida dentro de la app, y borrarlo todo eliminando la app. Como nada se guarda fuera de tu teléfono, al borrar la app se borran sus datos.</p>"),
+    "<p>En iPhone y iPad puedes quitar el acceso a la cámara en Ajustes cuando quieras; en Android no hay ningún permiso que quitar. Puedes deshacer datas o empezar otra partida dentro de la app, y borrarlo todo eliminando la app. La app guarda sus datos solo en tu teléfono, así que al borrarla se borran. Una copia en tu propia copia de seguridad de iCloud o de Google, si la usas, se maneja desde tu cuenta de Apple o de Google.</p>"),
    ("Cambios a esta política",
     "<p>Si esta política cambia, la nueva versión se publicará en esta página con una nueva fecha de vigencia.</p>"),
    ("Contacto", "<p>¿Preguntas sobre la privacidad en Me Pegué? Escribe a " + MAIL + ".</p>"),

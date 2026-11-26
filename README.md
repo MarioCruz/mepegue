@@ -9,8 +9,8 @@ iPhone. Plain static HTML in English and Spanish, served by GitHub Pages.
 ## Pages
 - `index.html`, `es/index.html` — home page; the Help section is the support page
   (the Support URL in App Store Connect)
-- `privacy.html`, `es/privacy.html` — privacy policy (the Privacy Policy URL in App Store
-  Connect)
+- `privacy.html`, `es/privacy.html` — privacy policy for the iPhone, iPad and Android apps
+  (the Privacy Policy URL in App Store Connect and in the Google Play Console)
 - `assets/` — stylesheet, icon, share image, screenshots, and the script that rebuilds
   the contact link
 - `robots.txt`, `sitemap.xml`, `.nojekyll`
