@@ -16,37 +16,36 @@ T = {
   lang="en", other="es", other_label="Español", root="", up="es/",
   home="Home", how="How it works", help="Help", privacy="Privacy",
   title="Me Pegué — Domino score keeper that counts the dots from a photo",
-  desc="Me Pegué is a domino score keeper for iPhone. Photograph the tiles the losing team is holding and the app counts the dots on your phone, circles each one, and gives the points to the other team. English and Spanish. No account, no tracking.",
+  desc="Keep domino scores on iPhone. Pick the round winner, count the losing hand by photo or enter points manually, then confirm. Works offline in English and Spanish.",
   tag="The domino score keeper that counts the dots for you.",
-  sub="When a hand ends, take a photo of the tiles the losing team is still holding. Me Pegué counts every dot on your phone and gives the points to the other team.",
+  sub="Who won the round? Pick the team, then photograph the losing hand or enter the points yourself. Check the count before you add it to the winner’s score.",
   chips=["iPhone", "English and Español", "No account", "Works with no internet"],
-  soon="Coming soon to the App Store",
+  soon="Download on the App Store",
   how_h="How it works",
-  steps=[("Photograph the losing hand", "Lay the leftover tiles face up and take a photo from straight above."),
-         ("Check the count", "Every dot the app counted is circled on the photo, so a miss is obvious. Fix the number in a tap if it needs it."),
-         ("Give the points", "Pick who was holding the tiles and the points go to the other team.")],
-  video_h="See it in action",
-  video_cap="A full game on a real iPhone: photograph the hand, check the circled dots, give the points.",
-  video_alt="Screen recording of Me Pegué on an iPhone: counting a hand from a photo, fixing the count, and winning a game",
+  steps=[("Set up the game", "Choose double-six or double-nine, then choose a winning score of 100 or 150. Shuffle, draw your hands, and tap <strong>Open scorecard</strong>."),
+         ("Choose who won the round", "When the hand ends, tap <strong>End round</strong> on the scorecard. Under “Who won this round?”, tap the winning team’s name."),
+         ("Count the losing hand", "Lay the remaining tiles face up and photograph them from straight above. The app circles each dot it counts. Or tap <strong>Enter points manually</strong> to enter a number or tap out the tiles."),
+         ("Confirm the points", "Check the count and the team name, then tap the button to give that team the points. If the winner reaches the target, you’ll see the final score. Otherwise, you’ll return to the scorecard for the next round.")],
   shots_h="A look at the app",
-  shots=[("01_review", "A photo of dominoes with every counted dot circled, and the hand shown tile by tile"),
-         ("02_board", "The scoreboard: Nosotros 67, Ellos 23, with the list of rounds"),
-         ("03_tiles", "Entering a hand by tapping the tiles"),
+  shots=[("02_board", "The End round button below the scorecard: Nosotros 67, Ellos 23"),
+         ("winner", "Who won this round? The two choices are Nosotros and Ellos"),
+         ("01_review", "The losing hand with the counted dots circled and a button to give the points to Nosotros"),
+         ("03_tiles", "Manual entry: three tiles total 36 points for Nosotros"),
          ("04_win", "The game-over screen calling a pollona")],
   feat_h="Made for the domino table",
   feats=[("Counts from a photo", "Automatic dot counting with computer vision that runs on your phone."),
          ("You stay in charge", "Correct any count as a number, or by tapping out the tiles left in the hand."),
-         ("Cuban-style scoring", "Two teams, Nosotros and Ellos or any names you like. Play to 100, 150 or 200."),
+         ("Cuban-style scoring", "The teams start as Nosotros and Ellos. To use your own names, open settings on the scorecard."),
          ("Double-nine and double-six", "Works with both sets."),
          ("Rounds you can undo", "Every round is listed, and the last one can be undone."),
          ("Pollona", "The app calls it when the other side never scores.")],
   help_h="Help and support",
   help_lead="Answers to the common questions. If yours isn't here, write to us.",
   faq=[("The count is wrong. What do I do?",
-        "<p>Tap minus or plus to fix the number, or switch to Tiles and tap out the tiles in the hand. Nothing is scored until you tap the yellow button.</p><p>For the best count: lay the tiles face up, take the photo from straight above, and avoid heavy shadows and blur. Very dark or blurry photos are the ones it gets wrong.</p>"),
+        "<p>In Number, tap minus or plus to correct the count. Or switch to Tiles and tap out the hand. Nothing is scored until you confirm the points for the team you picked.</p><p>For a clearer photo, lay the tiles face up in good light and shoot from straight above.</p>"),
        ("Which domino sets does it work with?", "<p>Double-nine and double-six sets with dots.</p>"),
        ("How do I change the language?", "<p>Open settings with the sliders button on the scoreboard and choose English, Español, or the same language as your phone.</p>"),
-       ("How do I fix a score after the round is given?", "<p>Tap Undo last to remove the last round, or tap a team's score to type the correct number.</p>"),
+       ("I gave the points to the wrong team. How do I fix it?", "<p>Tap <strong>Undo last</strong> on the scorecard, or <strong>Undo the last round</strong> on the win screen. Tap End round again, pick the correct winner, and enter the points. To adjust just a team’s total, tap its score on the scorecard.</p>"),
        ("Where are my scores kept?", "<p>Only on your phone. There is no account and nothing is uploaded. Deleting the app deletes the scores.</p>"),
        ("Does it need the internet?", "<p>No. Everything, including counting the dots, happens on your phone.</p>"),
        ("What does \"me pegué\" mean?", "<p>It is what a Cuban player says on playing the last tile and winning the hand.</p>")],
@@ -83,37 +82,36 @@ T = {
   lang="es", other="en", other_label="English", root="../", up="../",
   home="Inicio", how="Cómo funciona", help="Ayuda", privacy="Privacidad",
   title="Me Pegué — Anotador de dominó que cuenta los puntos con una foto",
-  desc="Me Pegué es un anotador de dominó para iPhone. Tómale una foto a las fichas que le quedaron al equipo perdedor y la app cuenta los puntos en tu teléfono, marca cada uno y se los da al otro equipo. En español e inglés. Sin cuenta y sin rastreo.",
+  desc="Anota tus partidas de dominó en el iPhone. Elige quién ganó la data, cuenta las fichas con una foto o ingresa los puntos a mano y confirma. Funciona sin internet.",
   tag="El anotador de dominó que cuenta los puntos por ti.",
-  sub="Cuando termina una data, tómale una foto a las fichas que le quedaron al equipo perdedor. Me Pegué cuenta cada punto en tu teléfono y se los da al otro equipo.",
+  sub="¿Quién ganó la data? Elige al equipo y luego toma una foto de las fichas que le quedaron al equipo perdedor o ingresa los puntos a mano. Revisa la cuenta antes de sumarle los puntos al ganador.",
   chips=["iPhone", "Español e inglés", "Sin cuenta", "Funciona sin internet"],
-  soon="Muy pronto en el App Store",
+  soon="Descárgalo en el App Store",
   how_h="Cómo funciona",
-  steps=[("Tómale foto a las fichas", "Pon las fichas que quedaron boca arriba y tómales una foto desde arriba."),
-         ("Revisa la cuenta", "Cada punto que la app contó queda marcado con un círculo en la foto, así un error se ve enseguida. Corrige el número con un toque si hace falta."),
-         ("Da los puntos", "Elige quién se quedó con las fichas y los puntos van para el otro equipo.")],
-  video_h="Míralo en acción",
-  video_cap="Una partida completa en un iPhone de verdad: fotografía la mano, revisa los puntos marcados y da los puntos.",
-  video_alt="Grabación de pantalla de Me Pegué en un iPhone: contar una mano con una foto, corregir la cuenta y ganar una partida",
+  steps=[("Prepara la partida", "Elige doble seis o doble nueve y una meta de 100 o 150 puntos. Cuando hayan mezclado y repartido las fichas, toca <strong>Abrir el marcador</strong>."),
+         ("Elige quién ganó la data", "Al terminar la mano, toca <strong>Terminar ronda</strong> en el marcador. Cuando la app pregunte «¿Quién ganó esta ronda?», toca el nombre del equipo ganador."),
+         ("Cuenta las fichas del equipo perdedor", "Pon las fichas que quedaron boca arriba y tómales una foto desde arriba. La app marca con un círculo cada punto que cuenta. También puedes tocar <strong>Ingresar puntos a mano</strong> para indicar el total o introducir las fichas una por una."),
+         ("Confirma los puntos", "Revisa la cuenta y el nombre del equipo. Toca el botón para darle los puntos al ganador. Si llegó a la meta, verás el resultado final. Si no, volverás al marcador para la próxima data.")],
   shots_h="Un vistazo a la app",
-  shots=[("01_review", "Una foto de fichas con cada punto marcado y la mano mostrada ficha por ficha"),
-         ("02_board", "El marcador: Nosotros 67, Ellos 23, con la lista de datas"),
-         ("03_tiles", "Entrar una mano tocando las fichas"),
+  shots=[("02_board", "El botón Terminar ronda debajo del marcador: Nosotros 67, Ellos 23"),
+         ("winner", "¿Quién ganó esta ronda? Las opciones son Nosotros y Ellos"),
+         ("01_review", "Las fichas del equipo perdedor con los puntos marcados y un botón para darle los puntos a Nosotros"),
+         ("03_tiles", "Ingreso manual: tres fichas suman 36 puntos para Nosotros"),
          ("04_win", "La pantalla de fin de partida cantando una pollona")],
   feat_h="Hecho para la mesa de dominó",
   feats=[("Cuenta con una foto", "Cuenta los puntos automáticamente con visión por computadora que corre en tu teléfono."),
          ("Tú mandas", "Corrige cualquier cuenta con un número o tocando las fichas que quedaron."),
-         ("Se anota a lo cubano", "Dos equipos, Nosotros y Ellos o los nombres que quieras. Se juega a 100, 150 o 200."),
+         ("Se anota a lo cubano", "Los equipos empiezan como Nosotros y Ellos. Para cambiarles el nombre, abre los ajustes del marcador."),
          ("Doble nueve y doble seis", "Funciona con los dos juegos de fichas."),
          ("Datas que se pueden deshacer", "Cada data queda en la lista y la última se puede deshacer."),
          ("Pollona", "La app la canta cuando el otro equipo no anota.")],
   help_h="Ayuda y soporte",
   help_lead="Respuestas a las preguntas más comunes. Si la tuya no está, escríbenos.",
   faq=[("La cuenta salió mal. ¿Qué hago?",
-        "<p>Toca menos o más para corregir el número, o cambia a Fichas y toca las fichas de la mano. No se anota nada hasta que tocas el botón amarillo.</p><p>Para que cuente mejor: pon las fichas boca arriba, toma la foto desde arriba y evita sombras fuertes y fotos movidas. Las fotos muy oscuras o borrosas son las que falla.</p>"),
+        "<p>En Número, toca menos o más para corregir la cuenta. También puedes cambiar a Fichas e introducir las fichas una por una. No se anota nada hasta que confirmas los puntos para el equipo que elegiste.</p><p>Para que la foto salga clara, pon las fichas boca arriba en un lugar con buena luz y tómales la foto desde arriba.</p>"),
        ("¿Con qué fichas funciona?", "<p>Con juegos doble nueve y doble seis de puntos.</p>"),
        ("¿Cómo cambio el idioma?", "<p>Abre los ajustes con el botón de controles del marcador y elige English, Español o el mismo idioma del teléfono.</p>"),
-       ("¿Cómo corrijo los puntos después de dar la data?", "<p>Toca Deshacer para quitar la última data, o toca los puntos de un equipo para escribir el número correcto.</p>"),
+       ("Le di los puntos al otro equipo. ¿Cómo lo corrijo?", "<p>Toca <strong>Deshacer</strong> en el marcador o <strong>Deshacer la última data</strong> en la pantalla de fin de partida. Vuelve a tocar Terminar ronda, elige al equipo que ganó e ingresa los puntos. Si solo quieres ajustar el total de un equipo, toca su puntuación en el marcador.</p>"),
        ("¿Dónde se guardan mis puntos?", "<p>Solo en tu teléfono. No hay cuenta y no se sube nada. Si borras la app, se borran los puntos.</p>"),
        ("¿Necesita internet?", "<p>No. Todo, incluso contar los puntos, pasa en tu teléfono.</p>"),
        ("¿Qué quiere decir \"me pegué\"?", "<p>Es lo que dice un jugador cubano al poner su última ficha y ganar la data.</p>")],
@@ -227,22 +225,12 @@ def home(t):
   <p class="tag">{t['tag']}</p>
   <p class="sub">{t['sub']}</p>
   <ul class="chips">{chips}</ul>
-  <span class="soon">{t['soon']}</span>
+  <a class="soon" href="https://apps.apple.com/app/id6835237272">{t['soon']}</a>
 </div>
 
 <section id="how"><div class="wrap">
   <h2>{t['how_h']}</h2>
   <ol class="steps">{steps}</ol>
-</div></section>
-
-<section id="video"><div class="wrap">
-  <h2>{t['video_h']}</h2>
-  <figure class="demo">
-    <video controls playsinline preload="none" poster="{a}demo-poster.jpg" width="540" height="1174" aria-label="{t['video_alt']}">
-      <source src="{a}demo.mp4" type="video/mp4">
-    </video>
-    <figcaption>{t['video_cap']}</figcaption>
-  </figure>
 </div></section>
 
 <section><div class="wrap">
