@@ -15,11 +15,12 @@ T = {
  "en": dict(
   lang="en", other="es", other_label="Español", root="", up="es/",
   home="Home", how="How it works", help="Help", privacy="Privacy",
-  title="Me Pegué — Domino score keeper that counts the dots from a photo",
-  desc="Keep domino scores on iPhone. Pick the round winner, count the losing hand by photo or enter points manually, then confirm. Works offline in English and Spanish.",
-  tag="The domino score keeper that counts the dots for you.",
+  title="Domino Score Keeper App — Me Pegué counts the dots",
+  kw="Domino score keeper",
+  desc="Me Pegué is a domino score keeper for iPhone and iPad. This dominoes scorekeeper counts the dots from a photo, double-six or double-nine, with no internet.",
+  tag="The dominoes scorekeeper that counts the dots for you.",
   sub="Who won the round? Pick the team, then photograph the losing hand or enter the points yourself. Check the count before you add it to the winner’s score.",
-  chips=["iPhone", "English and Español", "No account", "Works with no internet"],
+  chips=["iPhone and iPad", "English and Español", "No account", "Works with no internet"],
   soon="Download on the App Store",
   how_h="How it works",
   steps=[("Set up the game", "Choose double-six or double-nine, then choose a winning score of 100 or 150. Shuffle, draw your hands, and tap <strong>Open scorecard</strong>."),
@@ -41,7 +42,9 @@ T = {
          ("Pollona", "The app calls it when the other side never scores.")],
   help_h="Help and support",
   help_lead="Answers to the common questions. If yours isn't here, write to us.",
-  faq=[("The count is wrong. What do I do?",
+  faq=[("Is there an app to keep score in dominoes?",
+        "<p>Yes. Me Pegué is a domino score keeper app for iPhone and iPad. It keeps score for two teams in double-six or double-nine dominoes, including the Cuban game, and can count the dots on the losing hand from a photo.</p>"),
+       ("The count is wrong. What do I do?",
         "<p>In Number, tap minus or plus to correct the count. Or switch to Tiles and tap out the hand. Nothing is scored until you confirm the points for the team you picked.</p><p>For a clearer photo, lay the tiles face up in good light and shoot from straight above.</p>"),
        ("Which domino sets does it work with?", "<p>Double-nine and double-six sets with dots.</p>"),
        ("How do I change the language?", "<p>Open settings with the sliders button on the scoreboard and choose English, Español, or the same language as your phone.</p>"),
@@ -81,11 +84,12 @@ T = {
  "es": dict(
   lang="es", other="en", other_label="English", root="../", up="../",
   home="Inicio", how="Cómo funciona", help="Ayuda", privacy="Privacidad",
-  title="Me Pegué — Anotador de dominó que cuenta los puntos con una foto",
-  desc="Anota tus partidas de dominó en el iPhone. Elige quién ganó la data, cuenta las fichas con una foto o ingresa los puntos a mano y confirma. Funciona sin internet.",
+  title="Anotador de dominó — Me Pegué cuenta los puntos",
+  kw="Anotador de dominó",
+  desc="Me Pegué es un anotador de dominó para iPhone y iPad. Cuenta los puntos de las fichas con una foto, en doble seis o doble nueve, y funciona sin internet.",
   tag="El anotador de dominó que cuenta los puntos por ti.",
   sub="¿Quién ganó la data? Elige al equipo y luego toma una foto de las fichas que le quedaron al equipo perdedor o ingresa los puntos a mano. Revisa la cuenta antes de sumarle los puntos al ganador.",
-  chips=["iPhone", "Español e inglés", "Sin cuenta", "Funciona sin internet"],
+  chips=["iPhone y iPad", "Español e inglés", "Sin cuenta", "Funciona sin internet"],
   soon="Descárgalo en el App Store",
   how_h="Cómo funciona",
   steps=[("Prepara la partida", "Elige doble seis o doble nueve y una meta de 100 o 150 puntos. Cuando hayan mezclado y repartido las fichas, toca <strong>Abrir el marcador</strong>."),
@@ -107,7 +111,9 @@ T = {
          ("Pollona", "La app la canta cuando el otro equipo no anota.")],
   help_h="Ayuda y soporte",
   help_lead="Respuestas a las preguntas más comunes. Si la tuya no está, escríbenos.",
-  faq=[("La cuenta salió mal. ¿Qué hago?",
+  faq=[("¿Hay una app para anotar los puntos del dominó?",
+        "<p>Sí. Me Pegué es un anotador de dominó para iPhone y iPad. Lleva la puntuación de dos equipos en dominó doble seis o doble nueve, incluido el dominó cubano, y puede contar con una foto los puntos de las fichas del equipo perdedor.</p>"),
+       ("La cuenta salió mal. ¿Qué hago?",
         "<p>En Número, toca menos o más para corregir la cuenta. También puedes cambiar a Fichas e introducir las fichas una por una. No se anota nada hasta que confirmas los puntos para el equipo que elegiste.</p><p>Para que la foto salga clara, pon las fichas boca arriba en un lugar con buena luz y tómales la foto desde arriba.</p>"),
        ("¿Con qué fichas funciona?", "<p>Con juegos doble nueve y doble seis de puntos.</p>"),
        ("¿Cómo cambio el idioma?", "<p>Abre los ajustes con el botón de controles del marcador y elige English, Español o el mismo idioma del teléfono.</p>"),
@@ -208,7 +214,7 @@ def home(t):
     a = t["root"] + "assets/"
     top, foot = chrome(t, "index.html")
     ld = f"""<script type="application/ld+json">
-{{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Me Pegué","operatingSystem":"iOS","applicationCategory":"UtilitiesApplication","inLanguage":["en","es"],"description":"{t['desc']}","url":"{url(t['lang'], 'index.html')}","image":"{BASE}assets/icon.png","author":{{"@type":"Person","name":"Mario Cruz"}}}}
+{{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Me Pegué","operatingSystem":"iOS","applicationCategory":"UtilitiesApplication","inLanguage":["en","es"],"description":"{t['desc']}","url":"{url(t['lang'], 'index.html')}","downloadUrl":"https://apps.apple.com/app/id6835237272","image":"{BASE}assets/icon.png","author":{{"@type":"Person","name":"Mario Cruz"}}}}
 </script>
 </head>
 <body>
@@ -221,7 +227,7 @@ def home(t):
     body = f"""<main>
 <div class="wrap hero">
   <img class="app" src="{a}icon.png" width="120" height="120" alt="">
-  <h1>Me Pegué</h1>
+  <h1>Me Pegué <span class="kw">{t['kw']}</span></h1>
   <p class="tag">{t['tag']}</p>
   <p class="sub">{t['sub']}</p>
   <ul class="chips">{chips}</ul>
